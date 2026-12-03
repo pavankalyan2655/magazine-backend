@@ -3,7 +3,7 @@ spring:
     uri: ${MONGO_URI}
     auto-index-creation: true
 jwt:
-  secret: ${JWT_SECRET:change-me-to-a-long-random-string-at-least-32-chars}
+  secret: ${JWT_SECRET}
   expiry-hours: 72
-app.cors-origin: ${CORS_ORIGIN:http://localhost:5173}
+app.cors-origin: ${CORS_ORIGIN}
 server.error.include-message: always
