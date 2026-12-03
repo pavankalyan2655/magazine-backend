@@ -1,7 +1,9 @@
 spring:
-  data.mongodb:
+  mongodb:
     uri: ${MONGO_URI}
-    auto-index-creation: true
+  data:
+    mongodb:
+      auto-index-creation: true
 jwt:
   secret: ${JWT_SECRET}
   expiry-hours: 72
